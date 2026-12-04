@@ -1,4 +1,6 @@
 [7.NoticeToRead.LeastPrime_theorem_Sow.html](https://github.com/user-attachments/files/35841980/7.NoticeToRead.LeastPrime_theorem_Sow.html)
+
+
 [V3.Wurus-Primes-Geometry.html](https://github.com/user-attachments/files/35841977/V3.Wurus-Primes-Geometry.html)
 <img width="502" height="502" alt="LP_polar_spirals" src="https://github.com/user-attachments/assets/96394732-5543-4e38-aa5f-72f466fcddd6" />
 [Eng.Report.Wurus.Power.pdf](https://github.com/user-attachments/files/35021417/Eng.Report.Wurus.Power.pdf)
